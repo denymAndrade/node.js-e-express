@@ -1,0 +1,23 @@
+function somar(a, b) {
+  return a + b;
+}
+
+function subtrair(a, b) {
+  return a - b;
+}
+
+function multiplicar(a, b) {
+  return a * b;
+}
+
+function dividir(a, b) {
+  return a / b;
+}
+
+// Exporta as funções para que possam ser usadas em outros arquivos
+module.exports = {
+  somar,
+  subtrair,
+  multiplicar,
+  dividir,
+};
